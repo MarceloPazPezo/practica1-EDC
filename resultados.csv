@@ -1,0 +1,16 @@
+CSV: file,n,structure,size_mb,avg_sum_us
+data/data_2pow6.txt,64,bit_vector + rank_support_v + select_support_mcl,0.000650,0.263770
+data/data_2pow6.txt,64,rrr_vector + rank_support_rrr + select_support_rrr,0.000155,0.314990
+data/data_2pow6.txt,64,sd_vector + rank_support_sd + select_support_sd,0.000288,0.099220
+data/data_2pow7.txt,128,bit_vector + rank_support_v + select_support_mcl,0.001055,0.147793
+data/data_2pow7.txt,128,rrr_vector + rank_support_rrr + select_support_rrr,0.000232,0.227934
+data/data_2pow7.txt,128,sd_vector + rank_support_sd + select_support_sd,0.000364,0.071315
+data/data_2pow8.txt,256,bit_vector + rank_support_v + select_support_mcl,0.002108,0.135203
+data/data_2pow8.txt,256,rrr_vector + rank_support_rrr + select_support_rrr,0.000415,0.207394
+data/data_2pow8.txt,256,sd_vector + rank_support_sd + select_support_sd,0.000502,0.066788
+data/data_2pow9.txt,512,bit_vector + rank_support_v + select_support_mcl,0.003962,0.128484
+data/data_2pow9.txt,512,rrr_vector + rank_support_rrr + select_support_rrr,0.000743,0.221153
+data/data_2pow9.txt,512,sd_vector + rank_support_sd + select_support_sd,0.000761,0.073398
+data/data_2pow10.txt,1024,bit_vector + rank_support_v + select_support_mcl,0.007700,0.128900
+data/data_2pow10.txt,1024,rrr_vector + rank_support_rrr + select_support_rrr,0.001407,0.249300
+data/data_2pow10.txt,1024,sd_vector + rank_support_sd + select_support_sd,0.001265,0.074256
